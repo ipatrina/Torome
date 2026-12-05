@@ -1,8 +1,8 @@
 <?php
 
   // Torome
-  // Version: 4.0.1
-  // Date: 2025.11
+  // Version: 4.0.2
+  // Date: 2026.11
 
 include "config.php";
 
@@ -168,7 +168,7 @@ if (isset($_GET["Action"]) && $_GET["Action"] === "Create") {
         $method = strtoupper($type) === "URL" ? "url" : "text";
     }
 
-    $life = $privacy ? time() + 1800 : 0;
+    $life = $privacy ? time() + 3600 : 0;
     $tag = "";
     $id = getUUID();
 
@@ -435,7 +435,7 @@ if ($body_type == "href") {
      } ?>">&nbsp;<label style="font-size: 14px;">(optional)</label>
 				</div>
 				<div style="margin-top: 10px; margin-bottom: 10px;">
-        <label><input style="color: black; font-size: 16px;" type="checkbox" name="privacy" value="1">Delete after 30 minutes</label>&nbsp;<label style="font-size: 14px;">(privacy option)</label>
+        <label><input style="color: black; font-size: 16px;" type="checkbox" name="privacy" value="1" checked="checked">Delete after 60 minutes</label>&nbsp;<label style="font-size: 14px;">(privacy option)</label>
         </div>
 				<br>
  			   <input type="submit" value="Shorten!" style="width: 150px; height: 40px; font-size: 22px;">
@@ -444,7 +444,7 @@ if ($body_type == "href") {
 			<a href="?Action=Management" style="color: Black; font-size: 18px;">Management Panel</a>
 <?php }
 ?>
-			<h5 style="color: black; text-align: center;">© 2021-2025 Torome</h5>
+			<h5 style="color: black; text-align: center;">© 2021-2026 Torome</h5>
 			<br>
 			<br>
 			<br>
